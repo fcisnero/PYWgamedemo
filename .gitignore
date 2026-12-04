@@ -1,0 +1,5 @@
+# Caché del editor de Godot (no se sube)
+.godot/
+
+# Ejecutables de Windows: se adjuntan en el release, no en el repositorio
+builds/
