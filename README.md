@@ -10,7 +10,7 @@ Juego de prueba creado por la organización del **PyWeekend 19 (ESPOL)** para si
 
 ## Jugar
 
-👉 **https://USUARIO.github.io/REPOSITORIO/** (reemplazar con tu usuario y el nombre del repositorio)
+👉 https://fcisnero.github.io/PYWgamedemo/
 
 Probado en Google Chrome y Microsoft Edge de escritorio.
 
@@ -18,7 +18,7 @@ Probado en Google Chrome y Microsoft Edge de escritorio.
 
 | Nombre | Usuario de GitHub |
 | --- | --- |
-| [Tu nombre] | [@tu-usuario] |
+| [FCB] | [fcisnero] |
 
 ## Controles
 
@@ -36,7 +36,7 @@ Probado en Google Chrome y Microsoft Edge de escritorio.
 
 ## Créditos y licencias
 
-- Programación: [Tu nombre].
+- Programación: [FCB].
 - Gráficos: dibujados por código en GDScript (sin recursos de terceros).
 - Hecho con [Godot Engine](https://godotengine.org) 4.3 (licencia MIT) y GDScript.
 - ESPOL · PyWeekend 19 · Leyenda: La Dama Tapada.
